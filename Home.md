@@ -15,7 +15,7 @@ Este juego se Acabara hasta que todos los usuarios lleguen a perder en esta inva
 # 
 El objetivo de este proyecto es poder implementar todo nuestro conocimiento en Programación Orientado a Objetos con mucha creatividad para ser  evaluados de forma aceptable por los futuros usuarios que jugaran nuestro Juego. 
 
-En este caso el objetivo principal que se quiere lograr con los jugadores  es que ellos se entretengan al utilizar este dinámico juego que compartirá escenario con otro jugador , que obtendrán ambos un puntaje que los puede llegar a colocar en el rango numero 1  de la lista de todas las partidas.
+En este caso el objetivo principal que se quiere lograr con los jugadores  es que ellos se entretengan al utilizar este dinámico juego que compartirán escenario con otro jugadores, que obtendrán  un puntaje que los puede llegar a colocar en el rango numero 1  de la lista de todas las partidas.
 
 
 >#  III. Requisitos para el prototipo.
