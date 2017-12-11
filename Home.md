@@ -1,6 +1,6 @@
 
  ># I. Introducción
-                                      ****Z O M B I E  - A T T A C K
+                                       Z O M B I E  - A T T A C K
 
 
 
