@@ -1,5 +1,5 @@
 
- > # I Introducción
+ ># I. Introducción
                                       Z O M B I E  - A T T A C K
 
 
@@ -11,7 +11,7 @@ Zombie Attack se categoriza por ser muy dinámico y creativo para la vista de lo
 Conforme los jugadores van sobreviviendo y obteniendo un cierto puntaje ,este juego se pondrá un mas difícil, cada vez se les dificultara sobrevivir puesto  habrá obstáculos cada vez mas fuertes  como Enemigos Superiores y difícil de Eliminar.
 Este juego se Acabara hasta que todos los usuarios lleguen a perder en esta invasión.
 
->#  II Objetivo
+># II. Objetivo
 # 
 El objetivo de este proyecto es poder implementar todo nuestro conocimiento en Programación Orientado a Objetos con mucha creatividad para ser  evaluados de forma aceptable por los futuros usuarios que jugaran nuestro Juego. 
 
