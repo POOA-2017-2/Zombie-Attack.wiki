@@ -1,9 +1,12 @@
 
  > # I Introducción
-                                               Z O M B I E  - A T T A C K
+                                           Z O M B I E  - A T T A C K
 
 
- Es un juego de plataforma desarrollado en lenguaje Java adaptando la Programación Orientada A Objeto para su  creación.
+Es un juego de plataforma desarrollado en lenguaje Java adaptando la Programación Orientada A Objeto para su  creación.
+Zombie Attack se categorisa por ser muy dinámico y creativo para la vista de los usuarios , en el cual la drama de este juego 
+es un juego muy dinámico en el se le mostrara a los Usuario  
+
 
 
 
