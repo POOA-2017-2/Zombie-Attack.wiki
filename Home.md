@@ -7,7 +7,7 @@
 
 
 Es un juego de plataforma desarrollado en lenguaje Java adaptando la Programación Orientada A Objeto para su  creación.
-Zombie Attack se categoriza por ser muy dinámico y creativo para la vista de los jugadores , en el cual la drama de este juego consta de un escenario lleno  de atacantes  zombies que deben ser  eliminados por los jugadores  en  este caso los  guerreros que lucharan ala par por sobrevivir al mundo infectado de zombies que están en todo su alrededor.
+Zombie Attack se categoriza por ser muy dinámico y creativo para la vista de los Usuarios , en el cual la drama de este juego consta de un escenario lleno  de atacantes  zombies que deben ser  eliminados por los jugadores  en  este caso los  guerreros que lucharan ala par por sobrevivir al mundo infectado de zombies que están en todo su alrededor.
 Conforme los jugadores van sobreviviendo y obteniendo un cierto puntaje ,este juego se pondrá un mas difícil, cada vez se les dificultara sobrevivir puesto  habrá obstáculos cada vez mas fuertes  como Enemigos Superiores y difícil de Eliminar.
 Este juego se Acabara hasta que todos los usuarios lleguen a perder en esta invasión.
 
