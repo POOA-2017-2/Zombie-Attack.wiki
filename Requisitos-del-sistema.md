@@ -7,7 +7,7 @@
 5. El prototipo implementa un ambiente dinámico utilizando método de concurrencia basados en hilos de cómputo.
 
 # II. Historias de usuario
-                                U S U A R I O
+                                  U S U A R I O
 * Yo como un **[Rol]**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
 
 ## II.1 Historias de usuario-administrador
@@ -15,5 +15,5 @@
 * Yo como un , necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
 
 ## II.2 Historias de usuario-cliente
-                                C L I E N T E
+                                 C L I E N T E
 * Yo como un , necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
