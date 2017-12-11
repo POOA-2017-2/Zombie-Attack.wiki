@@ -3,16 +3,22 @@
                                            Z O M B I E  - A T T A C K
 
 
+
+
+
 Es un juego de plataforma desarrollado en lenguaje Java adaptando la Programación Orientada A Objeto para su  creación.
-Zombie Attack se categoriza por ser muy dinámico y creativo para la vista de los usuarios , en el cual la drama de este juego consta de un escenario lleno de atacantes Zombies que deben ser eliminados por los Usuarios en este caso los  guerreros que lucharan ala par por sobrevivir al mundo infectado de Zombies que están en todo su alrededor, Conforme los usuarios van sobreviviendo y obteniendo un cierto puntaje , cada vez se le dificultara sobrevivir puesto se enfrentaran a un Enemigo superior cada vez mas Poderoso, y Este juego se terminara hasta que ambos jugadores lleguen a su final;El ganador sera el que obtenga al Final un Mayor puntaje.
+Zombie Attack se categoriza por ser muy dinámico y creativo para la vista de los jugadores , en el cual la drama de este juego consta de un escenario lleno  de atacantes  zombies que deben ser  eliminados por los jugadores  en  este caso los  guerreros que lucharan ala par por sobrevivir al mundo infectado de zombies que están en todo su alrededor.
+Conforme los usuarios van sobreviviendo y obteniendo un cierto puntaje ,este juego se pondrá un mas difícil, cada vez se les dificultara sobrevivir puesto  habrá obstáculos cada vez mas fuertes  como Enemigos Superiores y difícil de Eliminar.
 
 
 
 
 
 >#  II Objetivo
-El objetivo  Es permanecer el tiempo  posible sin ser Eliminado y Obtener  el mejor puntuaje  de todos los Guerreros
 
+
+El objetivo de este proyecto es poder implementar todo nuestro conocimiento y creatividad para ser  evaluados de forma aceptable por los futuros usuarios al jugar nuestro Juego. 
+En este caso el objetivo principal que se quiere lograr con los jugadores  es que ellos se entretengan al utilizar este dinámico juego que compartirá escenario con otros jugadores , que obtendrán un puntaje que los puede llegar a colocar en el rango numero 1  de la lista de todas las partidas.
 
 
 >#  III. Requisitos para el prototipo.
