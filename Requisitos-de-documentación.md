@@ -14,7 +14,7 @@ La forma que cada jugador podrá ver su estado en el juego es mediante su Barra 
 
 
 ## I.3 Instrucciones para el jugador.
-Este es un mundo lleno de atacantes zombies, tu misión es sobrevivir y obtener el mejor  puntaje de todas las partidas.
+Al principio se te mostrara un menú en el cual  para empezar a jugar tendrás que seleccionar el botón [P l a y] para iniciar el juego, el juego consta de un mundo lleno de atacantes zombies, que tu misión es sobrevivir y obtener el mejor  puntaje de todas las partidas.
 
 
 
@@ -22,16 +22,16 @@ Desplazamiento :Para poder desplazarte libremente por el escenario debes utiliza
 
 
 ***
-Defensa :Para poder disparar debes de dar clic en el botón  [D] que se te mostrar con la letra D, al ser presionada podrás utilizar la tecla D de tu teclado, podrás disparar en todo momento al enemigo.
+Defensa :Para poder disparar debes de dar clic en el botón  [D] que se te mostrar en la ventana del juego, al ser presionada podrás utilizar la tecla D de tu teclado así  podrás disparar en todo momento al enemigo.
 
 
 ***
-Puntuación :Tu puntuación final sera aquel en el cual hayas terminado el juego , recuerda que siempre se mostrara tu puntuación en la parte superior izquierda.
-cada vez que dispares aun enemigo se aumentara un punto+1 a tu puntuacion.
+Puntuación :Tu puntuación final sera aquella en el cual hayas terminado el juego , recuerda que siempre se mostrara tu puntuación en la parte superior izquierda;
+Cada vez que dispares aun enemigo se aumentara un punto+1 a tu puntuacion.
 
 
 ***
-Enemigos : 3 tipos de enemigos [1]-Fijos = tendrás una dirección fija en el escenario, [2]-Con movimiento= tendrán movimiento propio , te seguirán a lo largo del escenario y [3]-El Boss= Es enemigo superior con ataques poderosos  y una gran resistencia . 
+Enemigos : Seran 3 tipos de enemigos [1]-Fijos = Tendrán  una dirección fija en el escenario, [2]-Con movimiento= Tendrán movimiento propio , que te seguirán a lo largo del escenario y [3]-El Boss= Es enemigo superior con ataques poderosos  y una gran resistencia . 
 
 
 # II. Manual para el administrador (USUARIO-ADMINISTRADOR).
