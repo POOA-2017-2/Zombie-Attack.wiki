@@ -2,21 +2,15 @@
  ># I. Introducción
                                        Z O M B I E  - A T T A C K
 
+Es un juego de plataforma desarrollado en lenguaje Java, adoptando la programación orientada a objetos para su creación. La forma que se  ideo este juego es que fuera visualmente agradable para  la vista de los usuarios, dinámico  en su  utilización y que tuviera una conexión Servidor y Cliente.
 
-
-
-
-Es un juego de plataforma desarrollado en lenguaje Java adaptando la Programación Orientada A Objeto para su  creación.
-Zombie Attack se categoriza por ser muy dinámico y creativo para la vista de los Usuarios.
-
-
-PROCESO....
 
 ># II. Objetivo
 # 
-El objetivo de este proyecto es poder implementar todo nuestro conocimiento en Programación Orientado a Objetos con mucha creatividad para ser  evaluados de forma aceptable por los futuros usuarios que jugaran nuestro Juego. 
+El objetivo de este proyecto es poder implementar cada uno de nosotros, conocimientos de la Programación Orientada a Objectos como la creación de las clases , herencia entre ellas,Colisión,la  Serializacion y Socket para obtener de este proyecto con buenas aceptaciones entre los  futuros usuarios. 
 
-PROCESO...
+
+
 
 >#  III. Requisitos para el prototipo.
 # 
