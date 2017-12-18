@@ -14,7 +14,7 @@ La forma que cada jugador podrá ver su estado en el juego es mediante su Barra 
 
 
 ## I.3 Instrucciones para el jugador.
-Al principio se te mostrara un menú en el cual  para empezar a jugar tendrás que seleccionar el botón [P l a y] para iniciar el juego, el juego consta de un mundo lleno de atacantes zombies, que tu misión es sobrevivir y obtener el mejor  puntaje de todas las partidas.
+Al principio se te mostrara un menú en el cual  para empezar a jugar tendrás que seleccionar el botón [_P l a y_] para iniciar el juego, el juego consta de un mundo lleno de atacantes zombies, que tu misión es sobrevivir y obtener el mejor  puntaje de todas las partidas.
 
 
 
@@ -22,7 +22,7 @@ Desplazamiento :Para poder desplazarte libremente por el escenario debes utiliza
 
 
 ***
-Defensa :Para poder disparar debes de dar clic en el botón  [D] que se te mostrar en la ventana del juego, al ser presionada podrás utilizar la tecla D de tu teclado así  podrás disparar en todo momento al enemigo.
+Defensa :Para poder disparar debes de dar clic en el botón  [_D_] que se te mostrar en la ventana del juego, al ser presionada podrás utilizar la tecla D de tu teclado así  podrás disparar en todo momento al enemigo.
 
 
 ***
@@ -50,7 +50,7 @@ Desplazamiento :Para poder desplazarte libremente por el escenario debes utiliza
 
 
 ***
-Defensa :Para poder disparar debes de dar clic en el botón  [D] que se te mostrar en la ventana del juego, al ser presionada podrás utilizar la tecla D de tu teclado así  podrás disparar en todo momento al enemigo.
+Defensa :Para poder disparar debes de dar clic en el botón  [_D_] que se te mostrar en la ventana del juego, al ser presionada podrás utilizar la tecla D de tu teclado así  podrás disparar en todo momento al enemigo.
 
 
 ***
