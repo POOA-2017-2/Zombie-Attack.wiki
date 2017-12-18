@@ -8,8 +8,9 @@ Este juego se Acabara hasta que todos los jugadores lleguen a perder en esta inv
 
 ## I.2 Reglas del juego.
 
-Jugador tendrá la oportunidad de obtener un puntaje en este juego  hasta que su vida termine por completo,
-La forma que el jugador podrá ver hasta donde jugar en su  Barra Vida que estará en todo momento de color azul.
+Los Jugadores tendrá la oportunidad de obtener un puntaje en este juego  hasta que su vida termine por completo,
+La forma que cada jugador podrá ver su estado en el juego es mediante su Barra Vida posicionada  en la parte superior de  color azul que indicara cuanta vida tiene.
+
 
 
 ## I.3 Instrucciones para el jugador.
