@@ -27,7 +27,7 @@ Defensa :Para poder disparar debes de dar clic en el botón  [D] que se te mostr
 
 ***
 Puntuación :Tu puntuación final sera aquella en el cual hayas terminado el juego , recuerda que siempre se mostrara tu puntuación en la parte superior izquierda;
-Cada vez que dispares aun enemigo se aumentara un punto+1 a tu puntuacion.
+Cada vez que dispares aun enemigo se aumentara un punto+1 a tu puntuación.
 
 
 ***
@@ -43,18 +43,32 @@ Enemigos : Seran 3 tipos de enemigos [1]-Fijos = Tendrán  una dirección fija e
 
 
 ## II.3 Instrucciones para el administrador.
+De igual manera que el usuario cliente se mostrara al  principio  un menú ,en el cual  para empezar a jugar tendrás que seleccionar el botón [_Play_];  y Para iniciar una partida  debes de esperar que se conecte el usuario a la misma ruta de conexión para empezar esta aventura de atacantes Zombies. Lo siguiente  es un recordatorio de los botones mostrados en la ventana del Juego.
+***
+
+Desplazamiento :Para poder desplazarte libremente por el escenario debes utilizar tu mouse  manteniendo el cursor dentro de los botones mostrados en la ventana.
+
+
+***
+Defensa :Para poder disparar debes de dar clic en el botón  [D] que se te mostrar en la ventana del juego, al ser presionada podrás utilizar la tecla D de tu teclado así  podrás disparar en todo momento al enemigo.
+
+
+***
+Puntuación :Tu puntuación final sera aquella en el cual hayas terminado el juego , recuerda que siempre se mostrara tu puntuación en la parte superior izquierda;
+Cada vez que dispares aun enemigo se aumentara un punto+1 a tu puntuacion.
 
 
 
 # III. Reporte técnico.
 
 ## III.1 Introducción
-
+--------
 
 ## III.2 Requisitos del sistema.
-
+--------
 
 ## III.3 Especificaciones técnicas.
-
+----------
 
 ## III.4 Instrucciones para el programador.
+------------
