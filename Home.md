@@ -7,7 +7,7 @@ Es un juego de plataforma desarrollado en lenguaje Java, adoptando la programaci
 
 ># II. Objetivo
 # 
-El objetivo de este proyecto es poder implementar cada uno de nosotros, conocimientos de la Programación Orientada a Objectos como la creación de las clases , herencia entre ellas,Colisión,la  Serializacion y Socket para obtener de este proyecto con buenas aceptaciones entre los  futuros usuarios. 
+El objetivo de este proyecto es poder implementar cada uno de nosotros, conocimientos de la Programación Orientada a Objectos como la creación de las clases , herencia entre ellas,Colisión,la  Serializacion y Socket para obtener de este proyecto  buenas aceptaciones entre los  futuros usuarios. 
 
 
 
